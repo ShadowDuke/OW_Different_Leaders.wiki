@@ -1,1 +1,7 @@
 [Babylonia](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Babylonia)
+[Carthage](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Carthage)
+[Egypt](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Egypt)
+[Parthia](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Parthia)
+[Persia](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Persia)
+[Rome](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Rome)
+[Sparta](https://github.com/ShadowDuke/OW_Different_Leaders/wiki/Sparta)
